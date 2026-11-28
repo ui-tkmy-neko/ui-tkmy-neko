@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Curiosity into Creation</title>
+  <desc id="desc">A calm navy and blue starfield with subtle geometric lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1224"/>
+      <stop offset=".55" stop-color="#14294B"/>
+      <stop offset="1" stop-color="#1D4D82"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="930" cy="115" r="250" fill="url(#glow)"/>
+  <g fill="none" stroke="#93C5FD" stroke-opacity=".22" stroke-width="1">
+    <path d="M700 0L940 150L1200 40M760 300L940 150L1200 270"/>
+    <path d="M840 0L940 150L1050 300M650 210L940 150L1120 70"/>
+    <circle cx="940" cy="150" r="88"/>
+    <circle cx="940" cy="150" r="132"/>
+    <path d="M940 18V282M808 150H1072"/>
+  </g>
+  <g fill="#E2E8F0">
+    <circle cx="104" cy="55" r="1.8"/><circle cx="222" cy="204" r="1.2"/>
+    <circle cx="352" cy="88" r="1.4"/><circle cx="486" cy="244" r="1.6"/>
+    <circle cx="590" cy="54" r="1.1"/><circle cx="694" cy="176" r="1.4"/>
+    <circle cx="788" cy="42" r="1.2"/><circle cx="1090" cy="218" r="1.5"/>
+    <circle cx="1150" cy="90" r="1.1"/><circle cx="44" cy="255" r="1.2"/>
+  </g>
+  <g fill="#BFDBFE">
+    <circle cx="180" cy="120" r="2.2"/><circle cx="540" cy="130" r="2"/>
+    <circle cx="1010" cy="60" r="2"/><circle cx="1125" cy="160" r="1.8"/>
+  </g>
+  <path d="M64 244H330" stroke="#60A5FA" stroke-width="2" stroke-opacity=".65"/>
+  <text x="64" y="126" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="42" font-weight="650" letter-spacing="1.5">Curiosity into Creation.</text>
+  <text x="66" y="166" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="3">UI TKMY  /  DEVELOPER</text>
+</svg>
