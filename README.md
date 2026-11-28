@@ -56,9 +56,6 @@
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ui-tkmy-neko&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=64748B&bg_color=FFFFFF" alt="GitHub statistics" />
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ui-tkmy-neko&hide_border=true&background=FFFFFF&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" alt="GitHub streak" />
 </div>
-
-## Activity｜開発アクティビティ
-
 <div align="center">
   <img src="./github-metrics.svg" width="78%" alt="GitHub language statistics" />
 </div>
