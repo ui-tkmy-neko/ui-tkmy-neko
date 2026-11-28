@@ -23,10 +23,10 @@ jobs:
 
           # 全体の構成
           template: classic
-          base: header
+          base: ""
           config_timezone: Asia/Tokyo
           config_padding: 8
-          config_order: base.header, isocalendar, languages, activity
+          config_order: isocalendar, languages, activity
 
           # 年間のコントリビューションカレンダー
           plugin_isocalendar: yes
