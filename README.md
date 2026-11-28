@@ -97,6 +97,8 @@
 
 ## Holopin｜Badges
 
+アカウント連携後に獲得バッジを表示します。
+
 <!-- Holopinアカウント作成後、下のコメントをプロフィールURLに置き換えて表示する
 <a href="https://holopin.io/@YOUR_HOLOPIN_USERNAME">
   <img src="https://holopin.io/api/user/board?user=YOUR_HOLOPIN_USERNAME" alt="Holopin badges" />
