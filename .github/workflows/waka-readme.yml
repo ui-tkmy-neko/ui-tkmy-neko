@@ -10,10 +10,12 @@ permissions:
 
 jobs:
   update-readme:
-    if: ${{ secrets.WAKATIME_API_KEY != '' }}
     runs-on: ubuntu-latest
+    env:
+      WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
     steps:
       - name: Update WakaTime section
+        if: env.WAKATIME_API_KEY != ''
         uses: athul/waka-readme@master
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
