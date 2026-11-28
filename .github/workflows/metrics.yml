@@ -26,7 +26,7 @@ jobs:
           base: ""
           config_timezone: Asia/Tokyo
           config_padding: 8
-          config_order: isocalendar, languages, activity
+          config_order: isocalendar, languages
 
           # 年間のコントリビューションカレンダー
           plugin_isocalendar: yes
@@ -39,9 +39,3 @@ jobs:
           plugin_languages_details: percentage
           plugin_languages_other: yes
 
-          # 最近の公開アクティビティ
-          plugin_activity: yes
-          plugin_activity_limit: 5
-          plugin_activity_days: 30
-          plugin_activity_visibility: public
-          plugin_activity_filter: push, pr, issue, release, review
