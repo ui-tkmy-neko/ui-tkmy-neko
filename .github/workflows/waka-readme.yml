@@ -1,26 +1,17 @@
-name: Update WakaTime statistics
+name: Waka Readme
 
 on:
-  schedule:
-    - cron: "30 0 * * *"
+  # for manual workflow trigger
   workflow_dispatch:
-
-permissions:
-  contents: write
+  schedule:
+    # runs at 12 AM UTC (5:30 AM IST)
+    - cron: "0 0 * * *"
 
 jobs:
   update-readme:
+    name: WakaReadme DevMetrics
     runs-on: ubuntu-latest
-    env:
-      WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
     steps:
-      - name: Update WakaTime section
-        if: env.WAKATIME_API_KEY != ''
-        uses: athul/waka-readme@master
+      - uses: athul/waka-readme@master # this action name
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-          SHOW_TITLE: true
-          TIME_RANGE: last_7_days
-          SHOW_TIME: true
-          SHOW_TOTAL: true
-          LANG_COUNT: 8
