@@ -1,35 +1,19 @@
-name: Generate GitHub metrics
-
+name: Metrics
 on:
-  schedule:
-    - cron: "23 0 * * *"
+  # Schedule daily updates
+  schedule: [{cron: "0 0 * * *"}]
+  # (optional) Run workflow manually
   workflow_dispatch:
-
-permissions:
-  contents: write
-
+  # (optional) Run workflow when pushing on master/main
+  push: {branches: ["master", "main"]}
 jobs:
-  metrics:
+  github-metrics:
     runs-on: ubuntu-latest
-    env:
-      METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+    environment: 
+      name: production
+    permissions:
+      contents: write
     steps:
-      - name: Generate metrics
-        if: env.METRICS_TOKEN != ''
-        uses: lowlighter/metrics@latest
+      - uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-          user: ui-tkmy-neko
-          template: classic
-          base: header, activity, community, repositories, metadata
-          config_timezone: Asia/Tokyo
-          plugin_isocalendar: true
-          plugin_isocalendar_duration: half-year
-          plugin_achievements: true
-          plugin_achievements_display: detailed
-          plugin_languages: true
-          plugin_languages_limit: 8
-          plugin_languages_sections: most-used
-          plugin_activity: true
-          plugin_activity_limit: 5
-          filename: github-metrics.svg
