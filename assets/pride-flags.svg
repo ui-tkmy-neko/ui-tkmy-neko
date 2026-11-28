@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="44" viewBox="0 0 360 44" role="img" aria-labelledby="title desc">
+<title id="title">Pride flags</title>
+<desc id="desc">Pansexual, non-binary, queer, and a symbolic rainbow mark for questioning.</desc>
+<defs><clipPath id="r1"><rect x="0" y="3" width="54" height="36" rx="3"/></clipPath><clipPath id="r2"><rect x="92" y="3" width="54" height="36" rx="3"/></clipPath><clipPath id="r3"><rect x="184" y="3" width="54" height="36" rx="3"/></clipPath><clipPath id="r4"><rect x="276" y="3" width="54" height="36" rx="3"/></clipPath></defs>
+<g clip-path="url(#r1)"><rect x="0" y="3" width="54" height="12" fill="#FF218C"/><rect x="0" y="15" width="54" height="12" fill="#FFD800"/><rect x="0" y="27" width="54" height="12" fill="#21B1FF"/></g>
+<g clip-path="url(#r2)"><rect x="92" y="3" width="54" height="9" fill="#FFF433"/><rect x="92" y="12" width="54" height="9" fill="#FFFFFF"/><rect x="92" y="21" width="54" height="9" fill="#9B59D0"/><rect x="92" y="30" width="54" height="9" fill="#2D2D2D"/></g>
+<g clip-path="url(#r3)"><rect x="184" y="3" width="54" height="9" fill="#D52D00"/><rect x="184" y="12" width="54" height="9" fill="#EF7627"/><rect x="184" y="21" width="54" height="9" fill="#FF9A56"/><rect x="184" y="30" width="54" height="9" fill="#FFFFFF"/></g>
+<g clip-path="url(#r4)"><rect x="276" y="3" width="9" height="36" fill="#E40303"/><rect x="285" y="3" width="9" height="36" fill="#FF8C00"/><rect x="294" y="3" width="9" height="36" fill="#FFED00"/><rect x="303" y="3" width="9" height="36" fill="#008026"/><rect x="312" y="3" width="9" height="36" fill="#004DFF"/><rect x="321" y="3" width="9" height="36" fill="#750787"/><text x="303" y="29" text-anchor="middle" fill="#FFFFFF" stroke="#333" stroke-width=".6" font-size="22" font-family="Arial,sans-serif">?</text></g>
+</svg>
