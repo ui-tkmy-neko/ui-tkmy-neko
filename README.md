@@ -48,19 +48,17 @@
 ## GitHub Overview｜GitHub統計
 
 <div align="center">
-  <a href="https://www.githubstats.tech"><img alt="ui-tkmy-neko's GitHub Stats" src="https://www.githubstats.tech/api/card?username=ui-tkmy-neko&theme=tokyo-night-storm&size=default&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=1&show_top_percent=1&contrib_stars=1" /></a>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ui-tkmy-neko&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&title_color=2563EB&icon_color=2563EB&text_color=64748B&bg_color=FFFFFF" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ui-tkmy-neko&layout=compact&hide_border=true&title_color=2563EB&text_color=64748B&bg_color=FFFFFF&langs_count=8" alt="Top languages" />
+  <h3>GitHub Rank</h3>
+  <img src="https://github-readme-stats.vercel.app/api?username=ui-tkmy-neko&hide=stars,commits,prs,issues,contribs,followers&hide_title=true&hide_border=true&show_icons=false&rank_icon=github&title_color=2563EB&text_color=64748B&bg_color=FFFFFF" alt="GitHub rank" />
   <br/>
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=ui-tkmy-neko&hide_border=true&background=FFFFFF&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" alt="GitHub streak" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ui-tkmy-neko&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=64748B&bg_color=FFFFFF" alt="GitHub statistics" />
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ui-tkmy-neko&hide_border=true&background=FFFFFF&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" alt="GitHub streak" />
 </div>
 
 ## Activity｜開発アクティビティ
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ui-tkmy-neko&bg_color=FFFFFF&color=64748B&line=2563EB&point=2563EB&area=true&hide_border=true" width="100%" alt="GitHub activity graph" />
-  <br/>
-  <img src="./github-metrics.svg" width="100%" alt="GitHub metrics and contribution calendar" />
+  <img src="./github-metrics.svg" width="100%" alt="GitHub contribution calendar, language statistics and recent activity" />
 </div>
 
 
