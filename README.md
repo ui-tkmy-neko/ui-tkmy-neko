@@ -60,7 +60,7 @@
 ## Activity｜開発アクティビティ
 
 <div align="center">
-  <img src="./github-metrics.svg" width="100%" alt="GitHub contribution calendar and language statistics" />
+  <img src="./github-metrics.svg" width="78%" alt="GitHub contribution calendar and language statistics" />
 </div>
 
 
