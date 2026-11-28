@@ -1,0 +1,24 @@
+name: Update WakaTime statistics
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    if: ${{ secrets.WAKATIME_API_KEY != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Update WakaTime section
+        uses: athul/waka-readme@master
+        with:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SHOW_TITLE: true
+          TIME_RANGE: last_7_days
+          SHOW_TIME: true
+          SHOW_TOTAL: true
+          LANG_COUNT: 8
