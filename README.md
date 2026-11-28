@@ -92,7 +92,11 @@
 ## WakaTime｜Coding Activity
 
 <!--START_SECTION:waka-->
-*WakaTime integration will appear here after setup.*
+
+```txt
+No activity tracked
+```
+
 <!--END_SECTION:waka-->
 
 ## Holopin｜Badges
