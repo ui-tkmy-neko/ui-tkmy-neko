@@ -53,11 +53,11 @@
     <img src="https://github-stats-extended.vercel.app/api?username=ui-tkmy-neko&theme=default&hide=stars,commits,prs,issues,contribs&hide_title=true&rank_icon=default&bg_color=FFFFFF&title_color=2563EB&text_color=64748B&icon_color=2563EB&hide_border=true&ring_color=2563EB" width="72%" alt="GitHub developer rank" />
   </a>
   <br/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ui-tkmy-neko&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=64748B&bg_color=FFFFFF" alt="GitHub statistics" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=ui-tkmy-neko&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=64748B&bg_color=FFFFFF" alt="GitHub statistics" />
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ui-tkmy-neko&hide_border=true&background=FFFFFF&ring=2563EB&fire=2563EB&currStreakLabel=2563EB" alt="GitHub streak" />
 </div>
 <div align="center">
-  <img src="./github-metrics.svg" width="78%" alt="GitHub language statistics" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ui-tkmy-neko&layout=compact&langs_count=6&card_width=420&hide_border=true&title_color=2563EB&text_color=64748B&bg_color=FFFFFF" width="78%" alt="Most used programming languages" />
 </div>
 
 
