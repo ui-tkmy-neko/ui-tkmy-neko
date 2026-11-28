@@ -62,6 +62,13 @@
   <img src="./github-metrics.svg" width="100%" alt="GitHub metrics and contribution calendar" />
 </div>
 
+
+## Recently Updated｜最近更新した公開リポジトリ
+
+<!-- RECENT-REPOS:START -->
+公開リポジトリの更新情報は、GitHub Actionsで定期的に取得します。
+<!-- RECENT-REPOS:END -->
+
 ## Achievements｜実績
 
 <div align="center">
