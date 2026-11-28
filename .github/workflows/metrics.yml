@@ -10,10 +10,12 @@ permissions:
 
 jobs:
   metrics:
-    if: ${{ secrets.METRICS_TOKEN != '' }}
     runs-on: ubuntu-latest
+    env:
+      METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
     steps:
       - name: Generate metrics
+        if: env.METRICS_TOKEN != ''
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
