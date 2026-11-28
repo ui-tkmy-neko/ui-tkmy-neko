@@ -110,11 +110,45 @@ No activity tracked
 ## Connect｜外部リンク
 
 <div align="center">
-  <a href="https://github.com/ui-tkmy-neko"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://atcoder.jp/users/UiTkmy"><img src="https://img.shields.io/badge/AtCoder-222222?style=for-the-badge&logo=atcoder&logoColor=white" alt="AtCoder" /></a>
-  <a href="https://codeforces.com/profile/UiTkmy"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
-  <a href="https://x.com/UiTkmy_Dev"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <img src="https://img.shields.io/badge/Personal_Blog-Coming_Soon-64748B?style=for-the-badge&logo=hashnode&logoColor=white" alt="Personal Blog — Coming Soon" />
+  <p><sub>Find me across development platforms, social media, and writing.</sub></p>
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://github.com/ui-tkmy-neko">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+        </a><br/>
+        <sub>Projects · Open Source · Activity</sub>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://atcoder.jp/users/UiTkmy">
+          <img src="https://img.shields.io/badge/AtCoder-222222?style=for-the-badge&logo=atcoder&logoColor=white" alt="AtCoder" />
+        </a><br/>
+        <sub>Competitive Programming</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://codeforces.com/profile/UiTkmy">
+          <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
+        </a><br/>
+        <sub>Competitive Programming</sub>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://x.com/UiTkmy_Dev">
+          <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+        </a><br/>
+        <sub>Updates · Daily Notes</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" colspan="2">
+        <a href="https://rdiary.tkmy-iit.org/members/author-id-001">
+          <img src="https://img.shields.io/badge/Technical_Blog-2563EB?style=for-the-badge&logo=hashnode&logoColor=white" alt="Technical Blog" />
+        </a><br/>
+        <sub>Articles · Development Logs · Ideas</sub>
+      </td>
+    </tr>
+  </table>
 </div>
 
 ## Contribution Snake｜コントリビューション
