@@ -220,7 +220,7 @@ GitHub Metricsのプラグイン設定で以下を有効化する想定です。
 <div align="center">
 
 <!-- Apple MusicのNow Playing連携を設定したら差し替える -->
-<a href="YOUR_APPLE_MUSIC_PROFILE_URL">
+<a href="https://music.apple.com/profile/UiTkmy">
   <img src="https://img.shields.io/badge/Apple%20Music-Listen%20with%20me-FA243C?style=flat-square&logo=applemusic&logoColor=white" />
 </a>
 
