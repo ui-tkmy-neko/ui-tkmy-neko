@@ -48,6 +48,7 @@
 ## GitHub Overview｜GitHub統計
 
 <div align="center">
+  [![ui-tkmy-neko's GitHub Stats](https://www.githubstats.tech/api/card?username=ui-tkmy-neko&theme=tokyo-night-storm&size=default&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=1&show_top_percent=1&contrib_stars=1)](https://www.githubstats.tech)
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ui-tkmy-neko&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&title_color=2563EB&icon_color=2563EB&text_color=64748B&bg_color=FFFFFF" alt="GitHub statistics" />
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ui-tkmy-neko&layout=compact&hide_border=true&title_color=2563EB&text_color=64748B&bg_color=FFFFFF&langs_count=8" alt="Top languages" />
   <br/>
