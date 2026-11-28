@@ -49,8 +49,8 @@
 
 <div align="center">
   <h3>DEVELOPER RANK</h3>
-  <a href="https://www.githubstats.tech">
-    <img src="https://www.githubstats.tech/api/card?username=ui-tkmy-neko&theme=tokyo-night-storm&size=default&show_name=1&show_grade=1&show_stars=0&show_commits=0&show_prs=0&show_issues=0&show_contributed=0&show_year=0&show_top_repo=0&show_profile=0&show_top_percent=1&contrib_stars=0" width="72%" alt="GitHub developer grade and percentile rank" />
+  <a href="https://github.com/stats-organization/github-stats-extended">
+    <img src="https://github-stats-extended.vercel.app/api?username=ui-tkmy-neko&theme=default&hide=stars,commits,prs,issues,contribs&hide_title=true&rank_icon=default&bg_color=FFFFFF&title_color=2563EB&text_color=64748B&icon_color=2563EB&hide_border=true&ring_color=2563EB" width="72%" alt="GitHub developer rank" />
   </a>
   <br/>
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ui-tkmy-neko&show_icons=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=64748B&bg_color=FFFFFF" alt="GitHub statistics" />
