@@ -20,7 +20,7 @@
 - **Interests:** Game Development, Horror Games, TRPG, Reading, Music, Conversation
 - **Creative:** Music Composition — ジャンルを限定せず、いろいろな音楽制作に挑戦中
 - **Favorite Artists:** まふまふ · ずっと真夜中でいいのに。
-- **Currently:** Game Development / Personal Developer Blog
+- **Currently:** Game Development
 
 ## Tech Stack｜技術スタック
 
