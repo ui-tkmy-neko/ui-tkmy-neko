@@ -64,7 +64,9 @@
 ## Recently Updated｜最近更新した公開リポジトリ
 
 <!-- RECENT-REPOS:START -->
-公開リポジトリの更新情報は、GitHub Actionsで定期的に取得します。
+| Repository | Description | Language |
+|---|---|---|
+| [Family-Heart-Plugin](https://github.com/ui-tkmy-neko/Family-Heart-Plugin) | — | Kotlin |
 <!-- RECENT-REPOS:END -->
 
 ## Achievements｜実績
