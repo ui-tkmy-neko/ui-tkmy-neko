@@ -92,7 +92,10 @@
 <!--START_SECTION:waka-->
 
 ```txt
-No activity tracked
+JSON       1 hr 39 mins          ████████████░░░░░░░░░░░░░   47.89 %
+C++        1 hr 20 mins          █████████▓░░░░░░░░░░░░░░░   38.76 %
+Markdown   27 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.13 %
+Text       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 %
 ```
 
 <!--END_SECTION:waka-->
