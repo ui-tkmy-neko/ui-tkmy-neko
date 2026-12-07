@@ -66,7 +66,7 @@
 <!-- RECENT-REPOS:START -->
 | Repository | Description | Language |
 |---|---|---|
-| [more-language-path](https://github.com/ui-tkmy-neko/more-language-path) | — | — |
+| [more-language-tech](https://github.com/ui-tkmy-neko/more-language-tech) | — | — |
 | [Family-Heart-Plugin](https://github.com/ui-tkmy-neko/Family-Heart-Plugin) | — | Kotlin |
 <!-- RECENT-REPOS:END -->
 
